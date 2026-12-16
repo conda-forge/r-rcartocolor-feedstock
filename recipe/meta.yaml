@@ -4,7 +4,7 @@
 
 package:
   name: r-rcartocolor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 00e1caebdedcb55b0427ef17f853b5471b4d846ead045198fbe82c910d272444
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
